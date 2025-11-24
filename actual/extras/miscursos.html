@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Cursos - StudyCorp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mis_cursos.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Mis Cursos</h1>
+    <a href="curso.html" class="back-btn">← Volver al inicio</a>
+  </header>
+
+  <main class="courses-container">
+    <!-- Curso 1 -->
+    <div class="course-card">
+      <img src="https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg" alt="Curso de programación">
+      <div class="course-info">
+        <h2>Mi primera clase de programación <span class="badge">Nuevo</span></h2>
+        <p>Aprende los fundamentos de la programación paso a paso, desarrollando tus primeras líneas de código con ejemplos prácticos.</p>
+        <a href="ruta.html"><button>Tomar curso</button></a>
+      </div>
+    </div>
+
+    <!-- Curso 3 (Diseño Gráfico) -->
+    <div class="course-card">
+      <img src="https://images.pexels.com/photos/4348404/pexels-photo-4348404.jpeg" alt="Curso de diseño gráfico">
+      <div class="course-info">
+        <h2>Diseño Gráfico Creativo</h2>
+        <p>Domina las herramientas y principios del diseño gráfico para crear piezas visuales impactantes y profesionales.</p>
+
+        <div class="progress-bar">
+          <div class="progress" style="width: 90%; background-color: #f6c23e;"></div>
+        </div>
+        <p class="progress-text">Progreso: 90% — Falta el examen final</p>
+
+        <a href="examen.html"><button>Continuar curso</button></a>
+      </div>
+    </div>
+
+    <!-- Curso 4 (Redes Informáticas) -->
+    <div class="course-card finalizado">
+      <img src="https://coltecno.com/wp-content/uploads/2024/08/tipos-redes-informaticas.jpg" alt="Curso de redes informáticas">
+      <div class="course-info">
+        <h2>Redes Informáticas Avanzadas <span class="badge-finalizado">Finalizado</span></h2>
+        <p>Aprende a diseñar, configurar y administrar redes informáticas con estándares actuales de seguridad y eficiencia.</p>
+
+        <div class="progress-bar">
+          <div class="progress" style="width: 100%; background-color: #4d8842;"></div>
+        </div>
+        <p class="progress-text">Progreso: 100% — Curso completado</p>
+
+        <button class="btn-disabled" disabled>Completado</button>
+      </div>
+    </div>
+
+    <!-- Curso 2 -->
+    <div class="course-card">
+      <img src="https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg" alt="Curso de marketing digital">
+      <div class="course-info">
+        <h2>Marketing Digital Profesional</h2>
+        <p>Descubre las estrategias más efectivas para posicionar marcas online y aumentar su alcance con herramientas digitales.</p>
+
+        <div class="progress-bar">
+          <div class="progress" style="width: 50%;"></div>
+        </div>
+        <p class="progress-text">Progreso: 50%</p>
+
+        <button>Continuar curso</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

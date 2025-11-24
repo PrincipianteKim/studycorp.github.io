@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clase Educativa — Mi primera clase de programación</title>
+  <link rel="stylesheet" href="ruta.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <!-- 🔙 Botón de regreso -->
+      <a href="miscursos.html" class="back-btn">← Volver a cursos</a>
+
+      <h1 class="title">Clase: Mi primera clase de programación</h1>
+      <p class="subtitle">Profesor: Alonso Rivera · 27 minutos · Nivel: Básico</p>
+    </header>
+
+    <section class="card">
+      <div class="stage">
+        <div class="video-panel">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/VxrIZGQfxmE?si=UnuOF57XySWtKtkj"
+              title="Video de la clase"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h2>Unidad 1: Introducción a la lógica de programación</h2>
+            <p>Resumen rápido: qué es un algoritmo, cómo funcionan las variables y la estructura básica de un programa.</p>
+          </div>
+        </div>
+
+        <aside class="comments-panel">
+          <div class="comments-header">
+            <h3>Comentarios</h3>
+            <p class="comments-sub">Participa con preguntas o apuntes</p>
+          </div>
+
+          <form id="commentForm" class="comment-form">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" type="text" placeholder="Tu nombre" required />
+
+            <label for="message">Comentario</label>
+            <textarea id="message" name="message" rows="3" placeholder="Escribe tu comentario..." required></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Enviar</button>
+              <button type="button" id="clearBtn" class="btn btn--ghost">Limpiar</button>
+            </div>
+          </form>
+
+          <div id="commentsList" class="comments-list">
+            <article class="comment">
+              <div class="comment__meta">
+                <strong>Ana</strong>
+                <time datetime="2025-10-03">Oct 3, 2025</time>
+              </div>
+              <p>¿Podrías explicar de nuevo qué es una variable?</p>
+            </article>
+            <article class="comment">
+              <div class="comment__meta">
+                <strong>Carlos</strong>
+                <time datetime="2025-10-03">Oct 3, 2025</time>
+              </div>
+              <p>Excelente clase, entendí la diferencia entre algoritmo y programa 👍</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="app__footer">
+      <small>© 2025 Aula Virtual — Ventana Educativa</small>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const form = document.getElementById('commentForm');
+      const commentsList = document.getElementById('commentsList');
+      const clearBtn = document.getElementById('clearBtn');
+
+      function createCommentElement(name, message) {
+        const article = document.createElement('article');
+        article.className = 'comment';
+        const meta = document.createElement('div');
+        meta.className = 'comment__meta';
+        const strong = document.createElement('strong');
+        strong.textContent = name;
+        const time = document.createElement('time');
+        const now = new Date();
+        time.setAttribute('datetime', now.toISOString());
+        time.textContent = now.toLocaleString();
+        meta.appendChild(strong);
+        meta.appendChild(time);
+        const p = document.createElement('p');
+        p.textContent = message;
+        article.appendChild(meta);
+        article.appendChild(p);
+        return article;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = form.name.value.trim() || 'Anónimo';
+        const message = form.message.value.trim();
+        if (!message) return;
+        const elem = createCommentElement(name, message);
+        commentsList.insertAdjacentElement('afterbegin', elem);
+        form.reset();
+      });
+
+      clearBtn.addEventListener('click', function () {
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

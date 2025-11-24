@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impacto de la implementación de perfiles digitales estudiantiles</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      background-color: #f8fff9;
+      color: #222;
+    }
+
+    .sidebar {
+      width: 240px;
+      background-color: #0a7c2b;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      padding: 20px 10px;
+      height: 100vh;
+      position: fixed;
+      left: 0;
+      top: 0;
+    }
+
+    div a {
+      text-decoration: none;
+      color: white;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 25px;
+      font-size: 20px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      padding: 12px 15px;
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .menu-item:hover {
+      background-color: #0fb844;
+    }
+
+    .menu-item i {
+      margin-right: 10px;
+    }
+
+    .main {
+      margin-left: 260px;
+      padding: 40px;
+      flex-grow: 1;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0a7c2b;
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .course {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .course:hover {
+      transform: translateY(-5px);
+    }
+
+    .course img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .course h3 {
+      color: #0a7c2b;
+      margin: 15px 0 5px;
+    }
+
+    .course p {
+      padding: 0 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .course button {
+      background-color: #0a7c2b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 15px 0 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .course button:hover {
+      background-color: #0fb844;
+    }
+
+    @media (max-width: 992px) {
+      .main {
+        margin-left: 0;
+        padding: 20px;
+      }
+
+      .sidebar {
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        height: auto;
+      }
+
+      .menu-item {
+        margin: 5px 0;
+        justify-content: center;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      h1 {
+        font-size: 18px;
+      }
+
+      .course img {
+        height: 150px;
+      }
+
+      .course p {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>StudyCorp</h2>
+    <a class="inicio" href="../index.html"><div class="menu-item"><i>🏠</i> Inicio</div></a>
+    <a href="miscursos.html" class="inico"><div class="menu-item"><i>🗂️</i> Mis Cursos</div></a>
+    <div class="menu-item"><i>💬</i> Comentarios</div>
+    <div class="menu-item"><i>🎓</i> Mis Certificados</div>
+    <div class="menu-item"><i>🔔</i> Notificaciones</div>
+  </div>
+
+  <div class="main">
+    <h1>Cursos Disponibles</h1>
+
+    <div class="courses">
+      <div class="course">
+        <img src="https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg" alt="Persona programando">
+        <h3>Curso de Python Avanzado</h3>
+        <p>Aprende a crear programas y automatizar tareas con Python.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg" alt="Persona con laptop programando">
+        <h3>JavaScript desde cero</h3>
+        <p>Domina la lógica y los fundamentos del desarrollo web.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg" alt="Programador con laptop">
+        <h3>Desarrollo Web Full Stack</h3>
+        <p>Conviértete en un desarrollador completo: front-end y back-end.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/1181359/pexels-photo-1181359.jpeg" alt="Programadora trabajando">
+        <h3>Introducción a la Ciberseguridad</h3>
+        <p>Protege sistemas y redes ante amenazas digitales.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg" alt="Joven programando en laptop">
+        <h3>Bases de Datos SQL</h3>
+        <p>Aprende a estructurar, consultar y gestionar bases de datos.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3182763/pexels-photo-3182763.jpeg" alt="Estudiante de tecnología">
+        <h3>Programación en C++</h3>
+        <p>Comprende los principios de la programación orientada a objetos.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3183198/pexels-photo-3183198.jpeg" alt="Equipo con laptops">
+        <h3>Desarrollo de Apps Móviles</h3>
+        <p>Crea aplicaciones para Android e iOS desde cero.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3862618/pexels-photo-3862618.jpeg" alt="Programadora analizando código">
+        <h3>Machine Learning</h3>
+        <p>Descubre el mundo de la inteligencia artificial aplicada.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3184450/pexels-photo-3184450.jpeg" alt="Estudiante con laptop">
+        <h3>HTML y CSS Moderno</h3>
+        <p>Diseña sitios web atractivos y adaptables.</p>
+        <button>Inscribirse</button>
+      </div>
+
+      <div class="course">
+        <img src="https://images.pexels.com/photos/3182824/pexels-photo-3182824.jpeg" alt="Desarrollador codificando">
+        <h3>React.js Profesional</h3>
+        <p>Construye interfaces dinámicas con el framework más usado.</p>
+        <button>Inscribirse</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
